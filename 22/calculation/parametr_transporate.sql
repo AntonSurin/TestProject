@@ -1,0 +1,193 @@
+create table calculation.parametr_transporate
+(
+    id              integer default nextval('calculation.parametr_transporate_id_seq'::regclass) not null,
+    house_id        integer                                                                      not null,
+    flat_id         integer                                                                      not null,
+    account_id      integer                                                                      not null
+        constraint pk_parametr_transporate
+            primary key,
+    territory_id    integer                                                                      not null,
+    dls             numeric(4),
+    dld             numeric(4),
+    dsq             numeric(8, 2),
+    dsqxv1354       numeric(8, 2),
+    dsqot1354       numeric(8, 2),
+    osq             numeric(6, 2),
+    cpr             smallint,
+    cbp             smallint,
+    vs              smallint,
+    br1             smallint,
+    nsq             numeric(6, 2),
+    chblk           smallint,
+    sn_kt           smallint,
+    osv             smallint,
+    co              smallint,
+    lf              smallint,
+    mu              smallint,
+    pz              smallint,
+    gv              smallint,
+    xv              smallint,
+    kub_mus         numeric(7, 4),
+    pldop           numeric(6, 2),
+    npldop          numeric(6, 2),
+    cprxv1354       numeric(4),
+    dsqgv1354       numeric(8, 2),
+    dsqos1354       numeric(8, 2),
+    is_closed       smallint,
+    ohr             smallint,
+    itp             smallint,
+    crm             smallint,
+    ep              smallint,
+    gp              smallint,
+    sum_ol          numeric(8, 2),
+    tar_mus         numeric(6, 2),
+    k_mus           numeric(6, 2),
+    rasel           numeric(11, 5),
+    raselday        numeric(11, 5),
+    lsrasel         numeric(1),
+    raselnight      numeric(11, 5),
+    rasgv           numeric(9, 5),
+    rasxv           numeric(9, 5),
+    rasot           numeric(9, 5),
+    hrasot          numeric(11, 5),
+    hrasgv          numeric(11, 5),
+    hgkal           numeric(11, 5),
+    hrasel          numeric(12, 5),
+    hrasxv          numeric(11, 5),
+    hraselday       numeric(12, 5),
+    hraselnight     numeric(12, 5),
+    rasgaz          numeric(9, 5),
+    vhrasel         numeric(9, 4),
+    vhrasot         numeric(9, 4),
+    vhraselday      numeric(9, 4),
+    vhraselnight    numeric(9, 4),
+    vhrasxv         numeric(9, 4),
+    vhrasgv         numeric(9, 4),
+    vdsqel          numeric(9, 4),
+    vdsqxv          numeric(9, 4),
+    vdsqelday       numeric(9, 4),
+    vdsqelnight     numeric(9, 4),
+    vdsqgv          numeric(9, 4),
+    vdsqot          numeric(9, 4),
+    hgazpod         numeric(11, 5),
+    dsqmu1354       numeric(11, 5),
+    ta              smallint,
+    to_kot          smallint,
+    lfnot           smallint,
+    cprel           numeric(5, 1),
+    etd             smallint,
+    vcprel          numeric(9, 4),
+    sqmop           numeric(8, 2),
+    cprot           numeric(5),
+    sum_rasot       numeric(11, 5),
+    vsum_rasot      numeric(11, 5),
+    vcprot          numeric(9, 4),
+    hcocall         smallint,
+    osq_lf          numeric(12, 2),
+    sum_lf          numeric(12, 2),
+    kol_lf          numeric(3),
+    hgv             smallint,
+    tech_water      smallint,
+    hxv             smallint,
+    hchblk          smallint,
+    vn              smallint,
+    col_reg         numeric(3),
+    ellgotall       numeric(7, 2),
+    ellgot          numeric(1),
+    gv_oi_gkal      numeric(9, 5),
+    count_owners    numeric(3),
+    flat_type       smallint,
+    post            smallint,
+    new_kom         smallint,
+    hxv_nasos       smallint,
+    hgv_nasos       smallint,
+    hosv_ou         smallint,
+    hosv_other      smallint,
+    hco_eu          smallint,
+    hco_nasos       smallint,
+    lfd             smallint,
+    type_adress     numeric(3),
+    ponorme         smallint,
+    dsqmusnew       numeric(9, 2),
+    dsqot_ind       numeric(8, 2),
+    sumrasot_ind    numeric(9, 5),
+    vdsqot_ind      numeric(9, 4),
+    vsumrasot_ind   numeric(9, 4),
+    hraselpark      numeric(12, 2),
+    dlpark          numeric(4),
+    d_sob           numeric(5, 2),
+    hrasgaz         numeric(11, 5),
+    komrespof       smallint,
+    kom_res         smallint,
+    kom_poot        smallint,
+    kom_resgv       smallint,
+    dsqot_odn       numeric(8, 2),
+    chek_ust_video  smallint,
+    ckidka          smallint,
+    hrasxvp         numeric(11, 5),
+    hrasknlp        numeric(11, 5),
+    dsqpark         numeric(8, 2),
+    arendam1        numeric(6, 2),
+    accountopen     numeric(2),
+    houseopen       numeric(2),
+    hco_tech_mop    smallint,
+    korr_ot         numeric(11, 5),
+    korr_gv         numeric(11, 5),
+    korr_nxv        numeric(11, 5),
+    korr_xv         numeric(11, 5),
+    korr_kan        numeric(11, 5),
+    korr_ed         numeric(11, 5),
+    korr_eddt       numeric(11, 5),
+    korr_en         numeric(11, 5),
+    prev_minus_odn  smallint,
+    negativ_odn_xv  numeric(15, 5),
+    negativ_odn_gv  numeric(15, 5),
+    negativ_odn_el  numeric(15, 5),
+    negativ_odn_nxv numeric(15, 5),
+    sum_gvs         numeric(12, 2),
+    pod_gaz         smallint,
+    sumnagr_s_per   numeric(11, 5),
+    tech_el         smallint,
+    otopoff         smallint,
+    otopsezon       numeric(1),
+    rem_lf          smallint,
+    span_el1        numeric(15, 5),
+    span_el2        numeric(15, 5),
+    code_region     numeric(2),
+    hxv_dorm        smallint,
+    hxv_type        smallint,
+    hgv_type        smallint,
+    hgv_ps          smallint,
+    hgv_stoyak      smallint
+);
+
+alter table calculation.parametr_transporate
+    owner to postgres;
+
+create index parametr_transporate_idx_account_id
+    on calculation.parametr_transporate (account_id);
+
+create index parametr_transporate_idx_house_id
+    on calculation.parametr_transporate (house_id) include (account_id);
+
+create index parametr_transporate_idx_is_clos_co_house_id
+    on calculation.parametr_transporate (is_closed, co) include (house_id, osq, nsq, pldop, npldop);
+
+create index parametr_transporate_idx_is_clos_gv_house_id
+    on calculation.parametr_transporate (is_closed) include (house_id, osq, nsq);
+
+create index parametr_transporate_idx_is_clos_house_id_cbp
+    on calculation.parametr_transporate (is_closed) include (house_id, cbp, br1, cpr);
+
+create index parametr_transporate_idx_is_clos_house_id_osq
+    on calculation.parametr_transporate (is_closed) include (house_id, osq, nsq);
+
+create index parametr_transporate_idx_is_clos_osv_house_id_osq
+    on calculation.parametr_transporate (is_closed, osv) include (house_id, osq, nsq);
+
+create index parametr_transporate_idx_is_clos_xv_house_id_osq
+    on calculation.parametr_transporate (is_closed, xv) include (house_id, osq, nsq);
+
+create index parametr_transporate_idx_is_closed_xv_house_id_cpr
+    on calculation.parametr_transporate (is_closed, xv) include (house_id, cpr);
+

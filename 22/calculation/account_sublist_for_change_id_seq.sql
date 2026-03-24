@@ -1,0 +1,6 @@
+create sequence calculation.account_sublist_for_change_id_seq;
+
+alter sequence calculation.account_sublist_for_change_id_seq owner to postgres;
+
+alter sequence calculation.account_sublist_for_change_id_seq owned by calculation.account_sublist_for_change.id;
+
